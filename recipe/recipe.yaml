@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: QuantLib
-  version: "1.44"
+  version: "1.44.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,12 +10,12 @@ package:
 
 source:
   url: https://github.com/lballabio/QuantLib/releases/download/v${{ version }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 34d7787a367404447f84be6942b19fd091f1e8e45a380d3f153e6cd8c4bb8ad8
+  sha256: ae17481c28c6e44b699419e19a0d03367500aa899b1fe164e3631d1f782591f7
   patches:
     - 0001-Remove-use-of-BOOST_ALL_DYN_LINK.patch
 
 build:
-  number: 1
+  number: 0
   skip: win and vc<14
 
 requirements:
